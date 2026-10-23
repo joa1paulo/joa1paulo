@@ -15,11 +15,12 @@ Sou estudante de **Ciência da Computação na Universidade Federal de Uberlând
 ## 🚀 Projetos em Destaque
 
 ### 🎓 Projetos e Estudos
+- **[SpringAWS](https://github.com/joa1paulo/SpringAWS):** API REST com Java e Spring Boot: autenticação JWT, PostgreSQL com Flyway, Docker e deploy no Render.
+- **[TurtleEye](https://github.com/joa1paulo/TurtleEye):** Ferramenta de análise de segurança em TypeScript e Node.js, com detecção por Regex e Fuzzer.
 - **[JAVA-PROJETOUNO](https://github.com/joa1paulo/JAVA-PROJETOUNO):** Projeto de POO, utilizando Java para fazer um clone do jogo UNO.
 - **[InventarioMidiasFuncionalHaskell](https://github.com/joa1paulo/InventarioMidiasFuncionalHaskell):** Projeto de programação funcional, utilizando Haskell para desenvolver um sistema de inventário de mídias.
-- **[TurtleEye](https://github.com/joa1paulo/TurtleEye):** WebApp feito com AI Studio utilizando TypeScript.
 - **[PadroesDeProjetoJava](https://github.com/joa1paulo/PadroesDeProjetoJava):** Repositório focado no estudo e implementação de Design Patterns em Java.
-- **[SpringAWS](https://github.com/joa1paulo/SpringAWS):** Práticas e integrações do framework Spring com serviços da AWS.
+ Práticas e integrações do framework Spring com serviços da AWS.
 - **[EstruturaDeDados](https://github.com/joa1paulo/EstruturaDeDados):** Implementações em C dos principais conceitos e algoritmos de estruturas de dados.
 
 ### 💻 Formação Complementar e Certificações
